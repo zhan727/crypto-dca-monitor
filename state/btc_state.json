@@ -3,10 +3,11 @@
     "T1": false,
     "T2": false,
     "T3": false,
-    "T4": true
+    "T4": false
   },
-  "last_check_utc": "2026-12-02T10:41:13.291075+00:00",
-  "last_price": 59568.755,
+  "last_check_utc": "2026-12-03T14:58:36.529769+00:00",
+  "last_flash_utc": "2026-12-03T14:58:36.422486+00:00",
+  "last_price": 52734.675,
   "last_ref": 79500.0,
-  "tier": "T3"
+  "tier": "T4"
 }
